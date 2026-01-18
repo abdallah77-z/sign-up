@@ -1,0 +1,121 @@
+body {
+    background-image: linear-gradient(to right, #0f172a, #1e293b, #334155);
+    margin: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h2 {
+    color: rgba(255, 255, 255, 0.918);
+    font-size: 20px;
+    margin: 10px 0;
+    text-align: left;
+    font-weight: normal;
+    width: 100%;
+    padding-left: 20px;
+    box-sizing: border-box;
+      /* ...existing code... */
+    margin-bottom: 4px; /* Reduce space below h2 */
+}   
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+p {
+    color: rgba(255, 255, 255, 0.562);
+    font-size: 15px;
+    line-height: 1.5;
+    /* ...existing code... */
+    margin-top: 4px; /* Reduce space above p */
+}
+
+button {
+    background-color: rgba(36, 193, 199, 0.822);
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-radius: 50px;
+    border: none; /* Removes the black border */
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+  margin-top: 0;
+    /* ...existing code... */
+}
+
+div.card {
+    background-color: #1e293b;
+    width: 100%px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 30px rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+div.container {
+    padding: 20px;
+    text-align: center;
+}
+
+input {
+    width: 350px;
+    height: 35px;
+    border-radius: 15px; /* Makes the input border circular */
+    border: 2px solid rgba(255, 255, 255, 0.363);
+    padding: 10px;
+    font-size: 15px;
+    margin-top: 10px;
+    background-color: #334155;
+    color: rgb(255, 255, 255);
+    outline: none;
+}
+
+.remember-label {
+    color: #fff;
+    font-size: 20px;
+    margin-left: 8px;
+    line-height: 1.5;
+    font-weight: normal;
+margin-right: 20px;
+}
+
+a {
+    color: rgba(36, 193, 199, 0.822);
+    font-size: 15px;
+    text-decoration: none;
+    margin-top: 10px;
+    display: inline-block;
+    text-align: left;
+    flex-grow: 1;
+}
+
+input[type="checkbox"] {
+    accent-color: #24c1c7; /* Changes the checkbox color (modern browsers) */
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+   padding-right: 20px;
+
+}
+
+h5 {
+    color: white;
+    font-size: 15px;
+        margin-top: 4px;    /* Reduce space above h5 */
+    margin-bottom: 0;   /* Remove extra space below h5 */
+    font-size: 15px;
+    font-weight: normal;
+}
+
+button[type="submit"] {
+    margin-bottom: 8px; /* Add space below the button */
+}

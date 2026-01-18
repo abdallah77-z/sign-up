@@ -1,0 +1,187 @@
+html code 
+
+<html>
+<head>
+  <title>js test</title>
+
+  <link rel="stylesheet"  href="CSSCODES.css" >
+</head>
+
+<body>
+
+  <h1>Learn and understand</h1>
+
+  <hr>
+
+<br><br>
+<br><br>
+
+<br><br>
+<br><br>
+
+    <h3>Sign Up .</h3>
+<form>
+    <div>
+    name
+<input type="text"  placeholder="username" >
+<br><br>
+email
+<input type="email" placeholder="email" >
+<br><br>
+password
+<input type="password" placeholder="password"  >
+<br><br>
+date
+<input type="date" >
+<br><br>
+gender
+<select>
+<option>male</option>
+<option>female</option>
+<option>not prefer to say</option>
+<option>something else</option>
+<option selected="gender">click</option>
+</select>
+<br><br>
+<input type="submit">
+</div>
+</form>
+
+
+<br><br>
+<br><br>
+
+<br><br>
+<br><br>
+
+
+<hr>
+
+
+
+
+
+
+
+
+
+<a href="#top"><img id="i" src="d:\كده واحد.png"></a>
+
+
+
+
+    <script src="javacodes.js" >  </script>
+</body>
+</html>
+
+-----------------------
+
+css code
+
+
+
+
+h1 {
+    color: #ffffff;
+    font-size: 100px;
+    padding-left:350px ;
+    margin-top: 200px;
+    text-transform: capitalize;
+    text-decoration:underline ;
+}
+
+h2 
+{
+    font-size: 25px ;
+    color: rgb(255, 255, 255);
+}
+
+h3 {
+    font-size: 40px;
+    color: #ffffff;
+}
+
+body {background-color: rgb(46, 45, 45) ;
+      border:rgb(78, 77, 77) 75px solid ;
+      padding-left: 50px;
+      padding-bottom: 50px;
+
+}
+
+img {border: 10px solid rgb(255, 255, 255);}
+
+img {box-shadow: 30px 30px 50px rgb(255, 255, 255) }
+
+img {width: 400; height: 400;} 
+
+img {margin-left: 360;}
+
+img {
+width: 20; height: 20;
+position:fixed;
+right:10px ;
+bottom: 10px;
+}
+
+
+img {
+transition: all 3s ease-in-out;
+margin-left: 1200px;
+}
+
+
+form {
+font-size: 35px;
+}
+
+
+
+
+
+
+
+
+div {
+border:10px solid rgb(255, 255, 255) ;
+width: 260;
+padding-left: 20px;
+padding-top: 20px;
+padding-bottom: 20px;
+padding-right: 100px;
+}
+
+h1:hover {
+    color: #575252;
+}
+
+
+
+
+
+
+------------------------------------------
+
+
+
+java code
+
+
+
+
+document.write("<h2>Before anything you should sign in to our website to continue :)</h2>");
+var x = new Date();
+var date = x.getDate();
+var day = x.getDay();
+var month = x.getMonth();
+var year = x.getFullYear();
+var hours = x.getHours();
+var min = x.getMinutes();
+var sec = x.getSeconds();
+var msec = x.getMilliseconds();
+var time = x.getTime();
+document.write("<br>");
+document.write("Current Date: " + date + "/" + (month + 1) + "/" + year);
+document.write("<br>");
+document.write("Current Time: " + hours + ":" + min + ":" + sec + "." + msec);
+document.write("<br>");
+document.write("Time in milliseconds since January 1, 1970: " + time);
