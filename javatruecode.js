@@ -1,4 +1,4 @@
 document.querySelector('form').addEventListener('submit', function(e) {
     e.preventDefault();
-    window.location.href = 'htcode.html';
+    window.location.href = 'index.html';
 });
